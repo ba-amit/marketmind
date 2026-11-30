@@ -2,58 +2,64 @@
 title: Morning Market Report
 ---
 
-# Morning Market Report — Friday, 27 November 2026
+# Morning Market Report — Monday, 30 November 2026
 
 ## Index snapshot (NSE, at run time)
 
 | Index | Level | Chg% |
 |---|---:|---:|
-| NIFTY 50 | 25,607.2 | -1.07 |
-| NIFTY BANK | 63,040.9 | -0.78 |
-| NIFTY MIDCAP 100 | 61,846.3 | +0.10 |
-| NIFTY SMALLCAP 100 | 19,481.3 | +0.56 |
-| NIFTY AUTO | 28,199.9 | -1.48 |
-| NIFTY FMCG | 49,212.4 | -0.93 |
-| NIFTY IT | 32,758.1 | -1.88 |
-| NIFTY METAL | 11,878.0 | +1.40 |
-| NIFTY PHARMA | 28,973.5 | -0.40 |
-| NIFTY REALTY | 959.0 | -1.43 |
-| NIFTY ENERGY | 36,935.0 | +0.15 |
+| NIFTY 50 | 26,150.5 | +2.12 |
+| NIFTY BANK | 64,787.2 | +2.77 |
+| NIFTY MIDCAP 100 | 62,976.7 | +1.83 |
+| NIFTY SMALLCAP 100 | 19,660.5 | +0.92 |
+| NIFTY AUTO | 28,741.0 | +1.92 |
+| NIFTY FMCG | 49,632.1 | +0.85 |
+| NIFTY IT | 33,443.7 | +2.09 |
+| NIFTY METAL | 11,990.4 | +0.95 |
+| NIFTY PHARMA | 29,713.9 | +2.56 |
+| NIFTY REALTY | 985.1 | +2.73 |
+| NIFTY ENERGY | 37,515.1 | +1.57 |
 
 ## FII / DII flows (₹ crore)
 
 | Category | Buy | Sell | Net |
 |---|---:|---:|---:|
-| DII | 17263.65 | 17820.07 | **-556.42** |
-| FII/FPI | 14259.45 | 12625.12 | **1634.33** |
+| DII | 21393.33 | 23698.88 | **-2305.55** |
+| FII/FPI | 75861.33 | 69555.96 | **6305.37** |
 
 ## Pre-open movers
 
-**Gainers:** BALKRISHNA (+10.1%), EVENTIONS (+9.9%), SURAJLTD (+8.6%), SGLRES (+8.1%), ALCODIS (+6.6%), SONAL (+6.2%), TECILCHEM (+5.7%), SANWARIA (+5.6%)
+**Gainers:** GOYALALUM (+20.0%), RKDL (+10.5%), EVENTIONS (+9.9%), MADHUCON (+9.3%), DHARAN (+8.3%), SACHEEROME (+8.3%), DELPHIFX (+8.3%), MKEXIM (+8.1%)
 
-**Losers:** VPFL (-9.9%), ALFREDHE (-6.0%), PANSARI (-5.6%), MODTHREAD (-5.5%), MOREPENLAB (-5.0%), NIMBSPROJ (-5.0%), BOSS (-4.9%), CREATIVEYE (-4.9%)
+**Losers:** C2C (-8.2%), MSL (-8.2%), MELSTAR (-5.0%), WATRANA (-5.0%), FWSTC (-5.0%), ITALIANE (-5.0%), SPELS (-5.0%), VPFL (-5.0%)
 
 ## Buy signals
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **BAJAJHLDNG** | 11933.0 | +4.4 | 65 | 4 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Volume spike on up day (+4.4%); Bullish candle: bullish-engulfing | clean |
-| **EICHERMOT** | 8180.0 | -1.9 | 67 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Golden cross (50/200 SMA) | clean |
-| **JSWSTEEL** | 1303.0 | +0.0 | 50 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Pullback in uptrend (RSI 50) | clean |
-| **ADANIGREEN** | 1348.8 | -1.2 | 47 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 47) | PE high (121), D/E high (3.8x), ROE low (7%) |
-| **BSE** | 3990.4 | +5.7 | 70 | 2 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA) | clean |
-| **HCLTECH** | 1468.6 | +6.4 | 67 | 2 | Uptrend (above rising 50/200 SMA); Closed back above 20 SMA | clean |
+| **HAL** | 5074.0 | +3.3 | 62 | 5 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; MACD bullish crossover; Volume spike on up day (+3.3%); Bullish candle: bullish-engulfing | clean |
+| **SOLARINDS** | 19450.0 | +6.6 | 55 | 4 | Uptrend (above rising 50/200 SMA); Closed back above 20 SMA; MACD bullish crossover; Volume spike on up day (+6.6%) | PE high (80) |
+| **EICHERMOT** | 8003.5 | -2.2 | 60 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Golden cross (50/200 SMA) | clean |
+| **ADANIGREEN** | 1327.6 | -1.6 | 44 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 44) | PE high (116), D/E high (3.8x), ROE low (7%) |
+| **BSE** | 3945.0 | -1.1 | 66 | 2 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA) | clean |
+| **BOSCHLTD** | 49170.0 | +0.7 | 54 | 2 | Uptrend (above rising 50/200 SMA); Bullish candle: hammer | clean |
+| **HCLTECH** | 1424.1 | -3.0 | 58 | 2 | Uptrend (above rising 50/200 SMA); MACD bullish crossover | clean |
+| **TITAN** | 4675.3 | +1.0 | 49 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49) | D/E high (2.2x) |
 
 ## Sell / caution signals
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **TMPV** | 262.0 | -0.0 | 41 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: hanging-man | ROE low (-2%) |
-| **ZYDUSLIFE** | 1194.2 | -3.4 | 51 | 3 | Closed below 20 SMA; MACD bearish crossover; Bearish candle: bearish-engulfing | clean |
-| **CUMMINSIND** | 4100.9 | +0.8 | 40 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
-| **ETERNAL** | 367.7 | -1.1 | 62 | 2 | MACD bearish crossover; Bearish candle: bearish-engulfing | PE high (685), ROE low (2%) |
-| **HINDZINC** | 526.6 | +1.3 | 44 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
-| **POLYCAB** | 7350.0 | -0.4 | 37 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
+| **HYUNDAI** | 2006.0 | -4.7 | 43 | 3 | Closed below 20 SMA; MACD bearish crossover; Volume spike on down day (-4.7%) | clean |
+| **SHRIRAMFIN** | 923.5 | -4.0 | 44 | 3 | Downtrend (below falling 50/200 SMA); Closed below 20 SMA; Volume spike on down day (-4.0%) | clean |
+| **TATASTEEL** | 163.9 | +0.2 | 36 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: shooting-star | clean |
+| **ADANIPORTS** | 1880.0 | -1.6 | 52 | 2 | Closed below 20 SMA; Volume spike on down day (-1.6%) | clean |
+| **BAJAJ-AUTO** | 10485.0 | -3.4 | 45 | 2 | Closed below 20 SMA; MACD bearish crossover | clean |
+| **COALINDIA** | 388.9 | -0.0 | 45 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: hanging-man | clean |
+| **JIOFIN** | 222.6 | -1.9 | 50 | 2 | Closed below 20 SMA; Bearish candle: bearish-engulfing | PE high (85), ROE low (1%) |
+| **MAXHEALTH** | 1071.3 | -0.9 | 72 | 2 | RSI overbought (72); Bearish candle: shooting-star | PE high (75) |
+| **POLYCAB** | 7429.0 | +1.1 | 40 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
+| **MOTHERSON** | 161.5 | -1.9 | 49 | 2 | Closed below 20 SMA; MACD bearish crossover | clean |
 
 ## Bulk deals (latest)
 
@@ -72,12 +78,12 @@ title: Morning Market Report
 
 ## Headlines
 
-- [India's forex reserves fall $4.44 billion to $700.90 billion on gold losses](https://www.business-standard.com/finance/news/india-s-forex-reserves-fall-4-44-billion-to-700-90-billion-on-gold-losses-126112700994_1.html) — _Zerodha Pulse_
-- [RBI cuts CRR maintenance requirement for banks back to 90% from Dec 1](https://www.business-standard.com/finance/news/rbi-cuts-crr-maintenance-requirement-for-banks-back-to-90-from-dec-1-126112700971_1.html) — _Zerodha Pulse_
-- [TVS Motor forays into cargo tricycles with Armado, eyes overseas markets](https://www.business-standard.com/companies/news/tvs-motor-forays-into-cargo-tricycles-with-armado-eyes-overseas-markets-126112700940_1.html) — _Zerodha Pulse_
-- [Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight](https://www.thehindu.com/business/Industry/volkswagen-drags-rivals-mercedes-bmw-into-12-billion-india-tax-fight/article71750544.ece) — _Zerodha Pulse_
-- [India bonds slump as oil spike adds to RBI hike bets](https://economictimes.indiatimes.com/markets/bonds/india-bonds-slump-as-oil-spike-adds-to-rbi-hike-bets/articleshow/136221243.cms) — _Zerodha Pulse_
-- [AI regulation must precede job losses and economic disruption, says PMI chief](https://www.thehindu.com/business/Industry/ai-regulation-must-precede-job-losses-and-economic-disruption-says-pmi-chief/article71747517.ece) — _Zerodha Pulse_
+- [Punjab Assembly Elections: AAP Releases Third List, Names Candidates For 39 More Seats](https://www.ndtvprofit.com/india/punjab-assembly-elections-aap-releases-third-list-names-candidates-for-39-more-seats-12397272#publisher=newsstand) — _Zerodha Pulse_
+- [Centre's fiscal deficit widens to 56% of FY27 target in Apr-Oct period](https://www.business-standard.com/economy/news/india-s-april-october-fiscal-deficit-at-56-3-of-2026-27-target-govt-data-126113000773_1.html) — _Zerodha Pulse_
+- [Are Fewer Indians Flying? October Air Traffic Data Has The Answers](https://www.ndtvprofit.com/business/are-fewer-indians-flying-october-air-traffic-data-has-the-answers-12397274#publisher=newsstand) — _Zerodha Pulse_
+- [Tata Sons Approves Listing Proposal To RBI, Sets Aside Noel Tata's Restructuring Plan](https://www.ndtvprofit.com/business/tata-sons-approves-listing-proposal-to-rbi-sets-aside-noel-tatas-restructuring-plan-12397255#publisher=newsstand) — _Zerodha Pulse_
+- [Keralam Moves To Bring Non-Teaching Staff Recruitment Under Public Service Commission](https://www.ndtvprofit.com/education/keralam-moves-to-bring-non-teaching-staff-recruitment-under-public-service-commission-12397251#publisher=newsstand) — _Zerodha Pulse_
+- [Relief On Prices Ahead? Retail Inflation Will Fall Below 6% In A Few Months, Says CEA](https://www.ndtvprofit.com/economy/relief-on-prices-ahead-retail-inflation-will-fall-below-6-in-a-few-months-says-cea-12396946#publisher=newsstand) — _Zerodha Pulse_
 - [Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher](https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html) — _Moneycontrol Market Reports_
 - [Sensex, Nifty gain for third day in a row; easing volatility to support bull trend](https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html) — _Moneycontrol Market Reports_
 - [Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years](https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html) — _Moneycontrol Market Reports_

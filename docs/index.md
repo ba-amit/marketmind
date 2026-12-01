@@ -2,88 +2,68 @@
 title: Morning Market Report
 ---
 
-# Morning Market Report — Monday, 30 November 2026
+# Morning Market Report — Tuesday, 01 December 2026
 
 ## Index snapshot (NSE, at run time)
 
 | Index | Level | Chg% |
 |---|---:|---:|
-| NIFTY 50 | 26,150.5 | +2.12 |
-| NIFTY BANK | 64,787.2 | +2.77 |
-| NIFTY MIDCAP 100 | 62,976.7 | +1.83 |
-| NIFTY SMALLCAP 100 | 19,660.5 | +0.92 |
-| NIFTY AUTO | 28,741.0 | +1.92 |
-| NIFTY FMCG | 49,632.1 | +0.85 |
-| NIFTY IT | 33,443.7 | +2.09 |
-| NIFTY METAL | 11,990.4 | +0.95 |
-| NIFTY PHARMA | 29,713.9 | +2.56 |
-| NIFTY REALTY | 985.1 | +2.73 |
-| NIFTY ENERGY | 37,515.1 | +1.57 |
+| NIFTY 50 | 25,893.2 | -0.98 |
+| NIFTY BANK | 64,168.1 | -0.96 |
+| NIFTY MIDCAP 100 | 62,725.5 | -0.40 |
+| NIFTY SMALLCAP 100 | 19,816.0 | +0.79 |
+| NIFTY AUTO | 28,178.1 | -1.96 |
+| NIFTY FMCG | 49,628.3 | -0.01 |
+| NIFTY IT | 33,293.8 | -0.45 |
+| NIFTY METAL | 11,915.4 | -0.63 |
+| NIFTY PHARMA | 29,603.5 | -0.37 |
+| NIFTY REALTY | 968.6 | -1.67 |
+| NIFTY ENERGY | 37,456.6 | -0.16 |
 
 ## FII / DII flows (₹ crore)
 
 | Category | Buy | Sell | Net |
 |---|---:|---:|---:|
-| DII | 21393.33 | 23698.88 | **-2305.55** |
-| FII/FPI | 75861.33 | 69555.96 | **6305.37** |
+| DII | 16116.61 | 16235.97 | **-119.36** |
+| FII/FPI | 18270.23 | 17666.17 | **604.06** |
 
 ## Pre-open movers
 
-**Gainers:** GOYALALUM (+20.0%), RKDL (+10.5%), EVENTIONS (+9.9%), MADHUCON (+9.3%), DHARAN (+8.3%), SACHEEROME (+8.3%), DELPHIFX (+8.3%), MKEXIM (+8.1%)
+**Gainers:** AFCONS (+13.0%), PHOENIXLTD (+10.0%), TATACHEM (+8.4%), DHARAN (+8.3%), HILTON (+7.7%), SUMIT (+7.6%), KHERIAAUTO (+7.5%), SHANTI (+7.4%)
 
-**Losers:** C2C (-8.2%), MSL (-8.2%), MELSTAR (-5.0%), WATRANA (-5.0%), FWSTC (-5.0%), ITALIANE (-5.0%), SPELS (-5.0%), VPFL (-5.0%)
+**Losers:** SADHAV (-19.8%), SMLMAH-RE (-13.4%), SUVIDHAA (-12.8%), IEML-RE1 (-9.3%), EVENTIONS (-8.7%), ESFL (-6.9%), PASHUPATI (-5.0%), HEGRAPHITE (-5.0%)
 
 ## Buy signals
 
-| Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
-|---|---:|---:|---:|---:|---|---|
-| **HAL** | 5074.0 | +3.3 | 62 | 5 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; MACD bullish crossover; Volume spike on up day (+3.3%); Bullish candle: bullish-engulfing | clean |
-| **SOLARINDS** | 19450.0 | +6.6 | 55 | 4 | Uptrend (above rising 50/200 SMA); Closed back above 20 SMA; MACD bullish crossover; Volume spike on up day (+6.6%) | PE high (80) |
-| **EICHERMOT** | 8003.5 | -2.2 | 60 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Golden cross (50/200 SMA) | clean |
-| **ADANIGREEN** | 1327.6 | -1.6 | 44 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 44) | PE high (116), D/E high (3.8x), ROE low (7%) |
-| **BSE** | 3945.0 | -1.1 | 66 | 2 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA) | clean |
-| **BOSCHLTD** | 49170.0 | +0.7 | 54 | 2 | Uptrend (above rising 50/200 SMA); Bullish candle: hammer | clean |
-| **HCLTECH** | 1424.1 | -3.0 | 58 | 2 | Uptrend (above rising 50/200 SMA); MACD bullish crossover | clean |
-| **TITAN** | 4675.3 | +1.0 | 49 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49) | D/E high (2.2x) |
+_No candidates today._
 
 ## Sell / caution signals
 
-| Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
-|---|---:|---:|---:|---:|---|---|
-| **HYUNDAI** | 2006.0 | -4.7 | 43 | 3 | Closed below 20 SMA; MACD bearish crossover; Volume spike on down day (-4.7%) | clean |
-| **SHRIRAMFIN** | 923.5 | -4.0 | 44 | 3 | Downtrend (below falling 50/200 SMA); Closed below 20 SMA; Volume spike on down day (-4.0%) | clean |
-| **TATASTEEL** | 163.9 | +0.2 | 36 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: shooting-star | clean |
-| **ADANIPORTS** | 1880.0 | -1.6 | 52 | 2 | Closed below 20 SMA; Volume spike on down day (-1.6%) | clean |
-| **BAJAJ-AUTO** | 10485.0 | -3.4 | 45 | 2 | Closed below 20 SMA; MACD bearish crossover | clean |
-| **COALINDIA** | 388.9 | -0.0 | 45 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: hanging-man | clean |
-| **JIOFIN** | 222.6 | -1.9 | 50 | 2 | Closed below 20 SMA; Bearish candle: bearish-engulfing | PE high (85), ROE low (1%) |
-| **MAXHEALTH** | 1071.3 | -0.9 | 72 | 2 | RSI overbought (72); Bearish candle: shooting-star | PE high (75) |
-| **POLYCAB** | 7429.0 | +1.1 | 40 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
-| **MOTHERSON** | 161.5 | -1.9 | 49 | 2 | Closed below 20 SMA; MACD bearish crossover | clean |
+_No candidates today._
 
 ## Bulk deals (latest)
 
 | Stock | Client | Side | Qty | Price |
 |---|---|---|---:|---:|
-| AGIIL | THAKKAR NILESHKUMAR FARSHURAM HUF | BUY | 1150000 | 307.77 |
-| AKG | SHRI MUKTA SHARES | BUY | 167495 | 8.3 |
-| BCPL | ORION STOCKS LTD | BUY | 15453 | 65.34 |
-| BCPL | IRAGE BROKING SERVICES LLP | BUY | 86031 | 65.35 |
-| BRACEPORT | CORE INC | BUY | 198400 | 118.76 |
-| DHAMPURSUG | JUNOMONETA FINSOL PRIVATE LIMITED | BUY | 494034 | 188.26 |
-| DHAMPURSUG | CLT RESEARCH TECH PRIVATE LTD | BUY | 366668 | 190.39 |
-| DHAMPURSUG | PLUTUS WEALTH MANAGEMENT LLP | BUY | 402925 | 188.42 |
-| DHAMPURSUG | MICROCURVES TRADING PRIVATE LIMITED | BUY | 401661 | 189.06 |
-| DHAMPURSUG | ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED | BUY | 343944 | 191.81 |
+| AFCONS | QE SECURITIES LLP | BUY | 2446999 | 244.35 |
+| AFCONS | MICROCURVES TRADING PRIVATE LIMITED | BUY | 2408149 | 245.05 |
+| AFCONS | ALPHAGREP SECURITIES PRIVATE LIMITED | BUY | 2511266 | 243.98 |
+| AGIIL | JAINAM BROKING LIMITED | BUY | 740000 | 316.79 |
+| BLEL | ALPHAGREP SECURITIES PRIVATE LIMITED | BUY | 280321 | 418.4 |
+| BLEL | QE SECURITIES LLP | BUY | 225497 | 414.18 |
+| BLSPOLY | HRTI PRIVATE LIMITED | BUY | 388412 | 271.98 |
+| CORONA | AXIS MUTUAL FUND | BUY | 1220043 | 2216.47 |
+| CORONA | INVESCO MUTUAL FUND | BUY | 451161 | 2216.47 |
+| DELTACORP | QE SECURITIES LLP | BUY | 1624820 | 80.68 |
 
 ## Headlines
 
-- [Punjab Assembly Elections: AAP Releases Third List, Names Candidates For 39 More Seats](https://www.ndtvprofit.com/india/punjab-assembly-elections-aap-releases-third-list-names-candidates-for-39-more-seats-12397272#publisher=newsstand) — _Zerodha Pulse_
-- [Centre's fiscal deficit widens to 56% of FY27 target in Apr-Oct period](https://www.business-standard.com/economy/news/india-s-april-october-fiscal-deficit-at-56-3-of-2026-27-target-govt-data-126113000773_1.html) — _Zerodha Pulse_
-- [Are Fewer Indians Flying? October Air Traffic Data Has The Answers](https://www.ndtvprofit.com/business/are-fewer-indians-flying-october-air-traffic-data-has-the-answers-12397274#publisher=newsstand) — _Zerodha Pulse_
-- [Tata Sons Approves Listing Proposal To RBI, Sets Aside Noel Tata's Restructuring Plan](https://www.ndtvprofit.com/business/tata-sons-approves-listing-proposal-to-rbi-sets-aside-noel-tatas-restructuring-plan-12397255#publisher=newsstand) — _Zerodha Pulse_
-- [Keralam Moves To Bring Non-Teaching Staff Recruitment Under Public Service Commission](https://www.ndtvprofit.com/education/keralam-moves-to-bring-non-teaching-staff-recruitment-under-public-service-commission-12397251#publisher=newsstand) — _Zerodha Pulse_
-- [Relief On Prices Ahead? Retail Inflation Will Fall Below 6% In A Few Months, Says CEA](https://www.ndtvprofit.com/economy/relief-on-prices-ahead-retail-inflation-will-fall-below-6-in-a-few-months-says-cea-12396946#publisher=newsstand) — _Zerodha Pulse_
+- [Walmart's Nicholas joins Flipkart leaders to bid farewell to Krishnamurthy](https://www.business-standard.com/companies/news/walmart-s-nicholas-joins-flipkart-leaders-to-bid-farewell-to-krishnamurthy-126120200029_1.html) — _Zerodha Pulse_
+- [Buy, Sell Or Hold: Canara Bank, MTAR Technologies, Infosys, Varun Beverages, Maruti Suzuki | Ask Profit](https://www.ndtvprofit.com/markets/buy-sell-or-hold-canara-bank-mtar-technologies-infosys-varun-beverages-maruti-suzuki-bls-international-services-ask-profit-12379101#publisher=newsstand) — _Zerodha Pulse_
+- [Stocks To Watch Today: Tata Steel, Tech Mahindra, Paytm, APL Apollo, Canara Bank & More](https://www.ndtvprofit.com/markets/stocks-to-watch-today-tata-steel-tech-mahindra-paytm-apl-apollo-canara-bank-more-12403834#publisher=newsstand) — _Zerodha Pulse_
+- [Tata Steel drops sale of biz to APL Apollo Tubes, trims stake buy](https://www.business-standard.com/companies/news/tata-steel-reworks-apl-apollo-deal-drops-asset-transfer-trims-stake-buy-126120101338_1.html) — _Zerodha Pulse_
+- [PhysicsWallah Eyes Online Degree Crown With College Vidya, TeamLease EdTech Deals](https://www.ndtvprofit.com/business/physicswallah-eyes-online-degree-crown-with-college-vidya-teamlease-edtech-deals-12403949#publisher=newsstand) — _Zerodha Pulse_
+- [Jensen Huang In Garam Masala 2? Akshay Kumar's Unexpected Pick Has Ajay Devgn Confused](https://www.ndtvprofit.com/entertainment/jensen-huang-in-garam-masala-2-akshay-kumars-unexpected-pick-has-ajay-devgn-confused-12403794#publisher=newsstand) — _Zerodha Pulse_
 - [Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher](https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html) — _Moneycontrol Market Reports_
 - [Sensex, Nifty gain for third day in a row; easing volatility to support bull trend](https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html) — _Moneycontrol Market Reports_
 - [Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years](https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html) — _Moneycontrol Market Reports_

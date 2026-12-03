@@ -2,68 +2,80 @@
 title: Morning Market Report
 ---
 
-# Morning Market Report — Tuesday, 01 December 2026
+# Morning Market Report — Thursday, 03 December 2026
 
 ## Index snapshot (NSE, at run time)
 
 | Index | Level | Chg% |
 |---|---:|---:|
-| NIFTY 50 | 25,893.2 | -0.98 |
-| NIFTY BANK | 64,168.1 | -0.96 |
-| NIFTY MIDCAP 100 | 62,725.5 | -0.40 |
-| NIFTY SMALLCAP 100 | 19,816.0 | +0.79 |
-| NIFTY AUTO | 28,178.1 | -1.96 |
-| NIFTY FMCG | 49,628.3 | -0.01 |
-| NIFTY IT | 33,293.8 | -0.45 |
-| NIFTY METAL | 11,915.4 | -0.63 |
-| NIFTY PHARMA | 29,603.5 | -0.37 |
-| NIFTY REALTY | 968.6 | -1.67 |
-| NIFTY ENERGY | 37,456.6 | -0.16 |
+| NIFTY 50 | 25,670.0 | -0.86 |
+| NIFTY BANK | 63,785.6 | -0.60 |
+| NIFTY MIDCAP 100 | 62,074.7 | -1.04 |
+| NIFTY SMALLCAP 100 | 19,732.0 | -0.42 |
+| NIFTY AUTO | 28,199.4 | +0.08 |
+| NIFTY FMCG | 48,906.7 | -1.45 |
+| NIFTY IT | 32,547.2 | -2.24 |
+| NIFTY METAL | 11,896.5 | -0.16 |
+| NIFTY PHARMA | 29,612.6 | +0.03 |
+| NIFTY REALTY | 958.7 | -1.02 |
+| NIFTY ENERGY | 37,134.7 | -0.86 |
 
 ## FII / DII flows (₹ crore)
 
 | Category | Buy | Sell | Net |
 |---|---:|---:|---:|
-| DII | 16116.61 | 16235.97 | **-119.36** |
-| FII/FPI | 18270.23 | 17666.17 | **604.06** |
+| DII | 17077.29 | 14809.26 | **2268.03** |
+| FII/FPI | 18495.01 | 17206.61 | **1288.4** |
 
 ## Pre-open movers
 
-**Gainers:** AFCONS (+13.0%), PHOENIXLTD (+10.0%), TATACHEM (+8.4%), DHARAN (+8.3%), HILTON (+7.7%), SUMIT (+7.6%), KHERIAAUTO (+7.5%), SHANTI (+7.4%)
+**Gainers:** AARNAV (+12.1%), UMESLTD (+10.2%), MASKINVEST (+9.7%), POLYSPIN (+9.6%), DHARAN (+8.3%), MANINDS (+7.0%), ABMKNO (+6.3%), TECILCHEM (+6.3%)
 
-**Losers:** SADHAV (-19.8%), SMLMAH-RE (-13.4%), SUVIDHAA (-12.8%), IEML-RE1 (-9.3%), EVENTIONS (-8.7%), ESFL (-6.9%), PASHUPATI (-5.0%), HEGRAPHITE (-5.0%)
+**Losers:** SHUKRAMED (-11.4%), HBESD (-7.7%), PASHUPATI (-5.0%), KSHITIJPOL (-5.0%), VPFL (-5.0%), THAKDEV (-4.9%), EVENTIONS (-4.8%), RAJTV (-4.8%)
 
 ## Buy signals
 
-_No candidates today._
+| Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
+|---|---:|---:|---:|---:|---|---|
+| **ETERNAL** | 373.6 | +0.0 | 61 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Bullish candle: hammer | PE high (718), ROE low (2%) |
+| **ICICIBANK** | 1650.0 | +0.2 | 64 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Bullish candle: bullish-engulfing | clean |
+| **TCS** | 2522.3 | -3.9 | 55 | 2 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA) | clean |
 
 ## Sell / caution signals
 
-_No candidates today._
+| Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
+|---|---:|---:|---:|---:|---|---|
+| **MUTHOOTFIN** | 2486.1 | -1.1 | 38 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: shooting-star | D/E high (4.0x) |
+| **BAJAJHLDNG** | 12304.0 | -2.7 | 64 | 2 | Volume spike on down day (-2.7%); Bearish candle: bearish-engulfing | clean |
+| **JINDALSTEL** | 1134.3 | -0.8 | 54 | 2 | Closed below 20 SMA; Bearish candle: bearish-engulfing | ROE low (5%) |
+| **MAZDOCK** | 1907.0 | -1.7 | 52 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: bearish-engulfing | clean |
+| **NESTLEIND** | 1286.6 | -1.2 | 49 | 2 | Downtrend (below falling 50/200 SMA); Closed below 20 SMA | PE high (62) |
+| **TATACONSUM** | 1112.0 | -1.9 | 54 | 2 | Closed below 20 SMA; Bearish candle: bearish-engulfing | PE high (65), ROE low (8%) |
+| **VBL** | 425.5 | -1.5 | 49 | 2 | Downtrend (below falling 50/200 SMA); Closed below 20 SMA | PE high (150) |
 
 ## Bulk deals (latest)
 
 | Stock | Client | Side | Qty | Price |
 |---|---|---|---:|---:|
-| AFCONS | QE SECURITIES LLP | BUY | 2446999 | 244.35 |
-| AFCONS | MICROCURVES TRADING PRIVATE LIMITED | BUY | 2408149 | 245.05 |
-| AFCONS | ALPHAGREP SECURITIES PRIVATE LIMITED | BUY | 2511266 | 243.98 |
-| AGIIL | JAINAM BROKING LIMITED | BUY | 740000 | 316.79 |
-| BLEL | ALPHAGREP SECURITIES PRIVATE LIMITED | BUY | 280321 | 418.4 |
-| BLEL | QE SECURITIES LLP | BUY | 225497 | 414.18 |
-| BLSPOLY | HRTI PRIVATE LIMITED | BUY | 388412 | 271.98 |
-| CORONA | AXIS MUTUAL FUND | BUY | 1220043 | 2216.47 |
-| CORONA | INVESCO MUTUAL FUND | BUY | 451161 | 2216.47 |
-| DELTACORP | QE SECURITIES LLP | BUY | 1624820 | 80.68 |
+| DHANBANK | MICROCURVES TRADING PRIVATE LIMITED | SELL | 6359103 | 43.97 |
+| DHANBANK | PLUTUS WEALTH MANAGEMENT LLP | SELL | 3148959 | 44.15 |
+| DHANBANK | JUNOMONETA FINSOL PRIVATE LIMITED | SELL | 4813425 | 44.06 |
+| DHANBANK | HRTI PRIVATE LIMITED | SELL | 3879844 | 44.16 |
+| DHANBANK | QE SECURITIES LLP | SELL | 7780267 | 44.04 |
+| DHANBANK | IRAGE BROKING SERVICES LLP | SELL | 2133149 | 44.2 |
+| DHANBANK | ALPHAGREP SECURITIES PRIVATE LIMITED | SELL | 6438239 | 44.12 |
+| DHANBANK | NK SECURITIES RESEARCH PRIVATE LIMITED | SELL | 3641413 | 44.18 |
+| DHANBANK | CLT RESEARCH TECH PRIVATE LTD | SELL | 3631889 | 44 |
+| DHANBANK | MARWADI SHARES AND FINANCE LTD. | SELL | 3898350 | 44.23 |
 
 ## Headlines
 
-- [Walmart's Nicholas joins Flipkart leaders to bid farewell to Krishnamurthy](https://www.business-standard.com/companies/news/walmart-s-nicholas-joins-flipkart-leaders-to-bid-farewell-to-krishnamurthy-126120200029_1.html) — _Zerodha Pulse_
-- [Buy, Sell Or Hold: Canara Bank, MTAR Technologies, Infosys, Varun Beverages, Maruti Suzuki | Ask Profit](https://www.ndtvprofit.com/markets/buy-sell-or-hold-canara-bank-mtar-technologies-infosys-varun-beverages-maruti-suzuki-bls-international-services-ask-profit-12379101#publisher=newsstand) — _Zerodha Pulse_
-- [Stocks To Watch Today: Tata Steel, Tech Mahindra, Paytm, APL Apollo, Canara Bank & More](https://www.ndtvprofit.com/markets/stocks-to-watch-today-tata-steel-tech-mahindra-paytm-apl-apollo-canara-bank-more-12403834#publisher=newsstand) — _Zerodha Pulse_
-- [Tata Steel drops sale of biz to APL Apollo Tubes, trims stake buy](https://www.business-standard.com/companies/news/tata-steel-reworks-apl-apollo-deal-drops-asset-transfer-trims-stake-buy-126120101338_1.html) — _Zerodha Pulse_
-- [PhysicsWallah Eyes Online Degree Crown With College Vidya, TeamLease EdTech Deals](https://www.ndtvprofit.com/business/physicswallah-eyes-online-degree-crown-with-college-vidya-teamlease-edtech-deals-12403949#publisher=newsstand) — _Zerodha Pulse_
-- [Jensen Huang In Garam Masala 2? Akshay Kumar's Unexpected Pick Has Ajay Devgn Confused](https://www.ndtvprofit.com/entertainment/jensen-huang-in-garam-masala-2-akshay-kumars-unexpected-pick-has-ajay-devgn-confused-12403794#publisher=newsstand) — _Zerodha Pulse_
+- [Gold, Silver Rates Live Updates, December 3: Gold Price Steady, Silver Unchanged; Check Latest Rates In Mumbai, Delhi, Chennai](https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-silver-gold-prices-on-december-3-mcx-latest-rates-in-mumbai-delhi-chennai-hyderabad-bengaluru-and-kolkata-12409964#publisher=newsstand) — _Zerodha Pulse_
+- [Encube Ethicals IPO Opens Today: 10 Key Things To Know Before You Subscribe](https://www.ndtvprofit.com/markets/encube-ethicals-ipo-opens-today-10-key-things-to-know-before-you-subscribe-read-anand-rathis-report-12409968#publisher=newsstand) — _Zerodha Pulse_
+- [Canada Immigration Fee Hike: How Will New Charges Impact Indian Students, Work Permit Holders And PR Aspirants?](https://www.ndtvprofit.com/education/canada-immigration-fee-hike-how-will-new-charges-impact-indian-students-work-permit-holders-and-pr-aspirants-12409932#publisher=newsstand) — _Zerodha Pulse_
+- ['13 Minutes, 48,000 Requests': Aravind Srinivas Says Perplexity Detected AI Hacker Trying To Steal Credentials](https://www.ndtvprofit.com/technology/13-minutes-48-000-requests-aravind-srinivas-says-perplexity-detected-ai-hacker-trying-to-steal-credentials-12409970#publisher=newsstand) — _Zerodha Pulse_
+- [Warren Buffett: The investing genius who built a $1 trillion empire](https://economictimes.indiatimes.com/markets/stocks/news/warren-buffett-legendary-investor-and-oracle-of-omaha-goes-quiet/articleshow/136397375.cms) — _Zerodha Pulse_
+- [41% Upside? Axis Capital Initiates Coverage On NSE With 'Add'; Three Growth Engines To Watch](https://www.ndtvprofit.com/markets/nse-stock-41-percent-upside-axis-capital-initiates-coverage-with-add-3-growth-engines-to-watch-nse-share-price-today-bse-nifty-50-capital-markets-stoc-12409959#publisher=newsstand) — _Zerodha Pulse_
 - [Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher](https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html) — _Moneycontrol Market Reports_
 - [Sensex, Nifty gain for third day in a row; easing volatility to support bull trend](https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html) — _Moneycontrol Market Reports_
 - [Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years](https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html) — _Moneycontrol Market Reports_

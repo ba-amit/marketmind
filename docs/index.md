@@ -2,87 +2,87 @@
 title: Morning Market Report
 ---
 
-# Morning Market Report — Tuesday, 08 December 2026
+# Morning Market Report — Wednesday, 09 December 2026
 
 ## Index snapshot (NSE, at run time)
 
 | Index | Level | Chg% |
 |---|---:|---:|
-| NIFTY 50 | 25,935.3 | +0.05 |
-| NIFTY BANK | 64,155.7 | -0.17 |
-| NIFTY MIDCAP 100 | 62,913.1 | +0.82 |
-| NIFTY SMALLCAP 100 | 19,950.2 | +0.18 |
-| NIFTY AUTO | 28,404.8 | +1.02 |
-| NIFTY FMCG | 49,675.6 | +0.10 |
-| NIFTY IT | 34,655.9 | +0.62 |
-| NIFTY METAL | 11,999.2 | +0.13 |
-| NIFTY PHARMA | 30,305.0 | -0.10 |
-| NIFTY REALTY | 954.0 | +2.00 |
-| NIFTY ENERGY | 37,168.0 | +0.11 |
+| NIFTY 50 | 25,963.3 | +0.11 |
+| NIFTY BANK | 64,295.9 | +0.22 |
+| NIFTY MIDCAP 100 | 62,833.1 | -0.13 |
+| NIFTY SMALLCAP 100 | 20,105.7 | +0.78 |
+| NIFTY AUTO | 28,259.0 | -0.51 |
+| NIFTY FMCG | 49,262.7 | -0.83 |
+| NIFTY IT | 35,143.8 | +1.41 |
+| NIFTY METAL | 11,939.2 | -0.50 |
+| NIFTY PHARMA | 30,390.9 | +0.28 |
+| NIFTY REALTY | 942.1 | -1.24 |
+| NIFTY ENERGY | 36,955.8 | -0.57 |
 
 ## FII / DII flows (₹ crore)
 
 | Category | Buy | Sell | Net |
 |---|---:|---:|---:|
-| DII | 30565.22 | 15685.82 | **14879.4** |
-| FII/FPI | 18907.62 | 29138.01 | **-10230.39** |
+| DII | 14969.54 | 15623.98 | **-654.44** |
+| FII/FPI | 21051.96 | 17639.73 | **3412.23** |
 
 ## Pre-open movers
 
-**Gainers:** TRU (+9.9%), MKPL (+9.1%), MEDICAPQ (+8.8%), PALREDTEC (+8.8%), CENTUM (+8.5%), TIPSFILMS (+7.7%), TICL (+7.5%), HEADSUP (+7.3%)
+**Gainers:** BLUECOAST (+15.0%), REGENCERAM (+12.9%), GOLDTECH (+11.4%), CHAMUNDA (+10.8%), LEXUS (+9.9%), VISAMAN (+9.2%), DHARAN (+9.1%), CHEMFAB (+8.4%)
 
-**Losers:** BONLON-RE (-17.2%), RBMINFRA (-8.2%), SUKHJITS (-6.7%), ADANIPOWER (-5.1%), TAC (-5.0%), NECCLTD (-5.0%), FWSTC (-5.0%), SHREESIDHI (-5.0%)
+**Losers:** ADDIND (-15.9%), NORBTEAEXP (-7.7%), KSHITIJPOL (-5.0%), PASHUPATI (-5.0%), HINDCON (-5.0%), AIRPRO (-5.0%), SUNREST (-5.0%), SOMATEX (-5.0%)
 
 ## Buy signals
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **BHARTIARTL** | 2055.0 | +0.3 | 50 | 4 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Pullback in uptrend (RSI 50); Bullish candle: hammer | clean |
-| **DRREDDY** | 1437.0 | +3.9 | 67 | 4 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Closed back above 20 SMA; Volume spike on up day (+3.9%) | ROE low (7%) |
-| **JSWSTEEL** | 1346.9 | +3.3 | 59 | 4 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Closed back above 20 SMA; Bullish candle: bullish-engulfing | clean |
-| **TECHM** | 963.0 | +5.4 | 65 | 4 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; MACD bullish crossover; Volume spike on up day (+5.4%) | clean |
-| **ABB** | 7435.0 | -0.1 | 66 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Bullish candle: hammer | PE high (100) |
-| **AXISBANK** | 1454.0 | +0.8 | 69 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Golden cross (50/200 SMA) | clean |
-| **ETERNAL** | 379.0 | +2.0 | 62 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Bullish candle: bullish-engulfing | PE high (716), ROE low (2%) |
-| **GAIL** | 196.4 | +2.1 | 69 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; MACD bullish crossover | clean |
-| **GRASIM** | 3075.0 | +1.6 | 49 | 3 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49); Bullish candle: bullish-engulfing | ROE low (6%) |
-| **MOTHERSON** | 167.0 | +2.3 | 53 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Closed back above 20 SMA | clean |
+| **AXISBANK** | 1427.0 | -1.9 | 62 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Golden cross (50/200 SMA) | clean |
+| **CHOLAFIN** | 1759.5 | +2.5 | 49 | 3 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49); Volume spike on up day (+2.5%) | D/E high (6.7x) |
+| **DLF** | 803.5 | +2.2 | 66 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Bullish candle: bullish-engulfing | clean |
+| **BHARTIARTL** | 2033.8 | -1.0 | 47 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 47) | clean |
+| **GRASIM** | 3119.1 | +1.4 | 52 | 2 | Uptrend (above rising 50/200 SMA); Closed back above 20 SMA | ROE low (6%) |
+| **TVSMOTOR** | 4377.6 | +0.3 | 49 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49) | D/E high (3.2x) |
+| **TITAN** | 4828.7 | +3.4 | 58 | 2 | Uptrend (above rising 50/200 SMA); Closed back above 20 SMA | PE high (60), D/E high (2.2x) |
 
 ## Sell / caution signals
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **ADANIENSOL** | 1335.0 | -1.3 | 41 | 2 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA) | D/E high (1.7x) |
-| **ADANIPOWER** | 197.8 | +0.4 | 44 | 2 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA) | clean |
-| **AMBUJACEM** | 367.1 | -0.2 | 41 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: hanging-man | ROE low (4%) |
-| **CGPOWER** | 810.0 | -0.7 | 48 | 2 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA) | PE high (93) |
-| **EICHERMOT** | 8110.0 | +0.1 | 61 | 2 | MACD bearish crossover; Bearish candle: shooting-star | clean |
-| **POLYCAB** | 7309.0 | -0.5 | 37 | 2 | Downtrend (below falling 50/200 SMA); MACD bearish crossover | clean |
-| **IDEA** | 12.0 | +0.8 | 48 | 2 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA) | clean |
+| **ADANIPOWER** | 186.9 | -5.5 | 33 | 3 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA); Volume spike on down day (-5.5%) | clean |
+| **PFC** | 321.1 | -1.2 | 45 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: bearish-engulfing | D/E high (5.3x) |
+| **TMPV** | 262.1 | +0.6 | 45 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: shooting-star | ROE low (-2%) |
+| **TATAPOWER** | 327.7 | -0.4 | 42 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: hanging-man | D/E high (1.7x) |
+| **IDEA** | 11.9 | -0.7 | 46 | 3 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA); Bearish candle: bearish-engulfing | clean |
+| **ADANIENSOL** | 1344.2 | +0.7 | 43 | 2 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA) | D/E high (1.7x) |
+| **CGPOWER** | 810.0 | -0.0 | 48 | 2 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA) | PE high (93) |
+| **CUMMINSIND** | 4273.5 | -1.1 | 48 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: bearish-engulfing | clean |
+| **GODREJCP** | 898.7 | -2.8 | 49 | 2 | Closed below 20 SMA; MACD bearish crossover | clean |
+| **KOTAKBANK** | 518.8 | -0.7 | 64 | 2 | MACD bearish crossover; Bearish candle: shooting-star | clean |
 
 ## Bulk deals (latest)
 
 | Stock | Client | Side | Qty | Price |
 |---|---|---|---:|---:|
-| ACCORD | MANOJ AGARWAL | BUY | 33000 | 83.05 |
-| AJPACK | KEYA VIMAL SALOT | BUY | 249600 | 200 |
-| AJPACK | KHUSHBOO NAHAR | BUY | 150400 | 200 |
-| AJPACK | NIRAJ RAJNIKANT SHAH | BUY | 150400 | 200 |
-| AJPACK | NAVIN TEXTILE MARKETING PRIVATE LIMITED | BUY | 200000 | 200 |
-| AJPACK | ARA INVESTMENTS | BUY | 100000 | 209.97 |
-| APCOTEXIND | NK SECURITIES RESEARCH PRIVATE LIMITED | BUY | 284251 | 558.54 |
-| APCOTEXIND | ALGOCORE TRADING LLP | BUY | 426250 | 556.84 |
-| APCOTEXIND | JUNOMONETA FINSOL PRIVATE LIMITED | BUY | 388069 | 557.42 |
-| APCOTEXIND | ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED | BUY | 361016 | 558.18 |
+| QUICKHEAL | ALGOCORE TRADING LLP | BUY | 2605508 | 215.19 |
+| QUICKHEAL | VISHNU KUMAR JABDOLIYA | BUY | 281000 | 212.62 |
+| QUICKHEAL | VISUVASAM SELVARAJ | BUY | 353729 | 219.27 |
+| QUICKHEAL | ALPHAGREP SECURITIES PRIVATE LIMITED | BUY | 741179 | 213.87 |
+| QUICKHEAL | JUNOMONETA FINSOL PRIVATE LIMITED | BUY | 1597701 | 216.56 |
+| QUICKHEAL | PLUTUS WEALTH MANAGEMENT LLP | BUY | 541145 | 211.5 |
+| QUICKHEAL | MICROCURVES TRADING PRIVATE LIMITED | BUY | 3998036 | 217.05 |
+| QUICKHEAL | BLITZQUANT RESEARCH LLP | BUY | 928507 | 215.5 |
+| QUICKHEAL | QICAP MARKETS LLP | BUY | 288873 | 212.14 |
+| QUICKHEAL | IMC INDIA SECURITIES PRIVATE LIMITED | BUY | 768551 | 217.38 |
 
 ## Headlines
 
-- [UPL scraps demerger plan after shareholder backlash, opts for simpler restructuring](https://www.thehindu.com/business/upl-scraps-demerger-plan-after-shareholder-backlash-opts-for-simpler-restructuring/article71792024.ece) — _Zerodha Pulse_
-- [India-Canada trade deal talks may miss Modi visit deadline](https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece) — _Zerodha Pulse_
-- [12-Year-Old Bhopal Boy Learns Coding, Wins AI Competition In Russia With Tool To Process Public Complaints](https://www.ndtvprofit.com/education/12-year-old-bhopal-boy-learns-coding-wins-ai-competition-in-russia-with-tool-to-process-public-complaints-12434858#publisher=newsstand) — _Zerodha Pulse_
-- ['It Has Been So Liberating': Mindy Kaling Opens Up About Using GLP-1 Drugs For Weight Loss](https://www.ndtvprofit.com/lifestyle/mindy-kaling-on-her-weight-loss-journey-using-glp-1-really-vulnerable-and-nervous-talking-about-it-12434821#publisher=newsstand) — _Zerodha Pulse_
-- ['Same': Vaibhav Sooryavanshi's Brother Says He Bats As Fast As Him, His Reply Wins Hearts](https://www.ndtvprofit.com/sports/same-vaibhav-sooryavanshis-brother-says-he-bats-as-fast-as-him-his-reply-wins-hearts-12435077#publisher=newsstand) — _Zerodha Pulse_
-- [Petrol Use Up, Diesel Down: What November's Fuel Data Says About India's Economy](https://www.ndtvprofit.com/economy/petrol-use-up-diesel-down-what-novembers-fuel-data-says-about-indias-economy-12435035#publisher=newsstand) — _Zerodha Pulse_
+- [Jumanji: Open World Gets New India Release Date, Moves Away From Shah Rukh Khan's King](https://www.ndtvprofit.com/entertainment/jumanji-open-world-gets-new-india-release-date-moves-away-from-shah-rukh-khans-king-12441367#publisher=newsstand) — _Zerodha Pulse_
+- [Andrew Tate Faces 4 UK Charges Over Alleged Offences Involving Teenager](https://www.ndtvprofit.com/world/andrew-tate-faces-4-uk-charges-over-alleged-offences-involving-teenager-12441419#publisher=newsstand) — _Zerodha Pulse_
+- [Cyclone Kaani Intensifies Into Severe Cyclonic Storm; IMD Forecasts 120 Kmph Winds Ahead Of Maldives Crossing](https://www.ndtvprofit.com/india/cyclone-kaani-intensifies-into-severe-cyclonic-storm-imd-forecasts-120-kmph-winds-ahead-of-maldives-crossing-12441244#publisher=newsstand) — _Zerodha Pulse_
+- [Vrushakarma Box Office Collection Day 6: Naga Chaitanya Film Slows Further On Wednesday](https://www.ndtvprofit.com/entertainment/vrushakarma-box-office-collection-day-6-naga-chaitanya-film-slows-further-on-wednesday-12441415#publisher=newsstand) — _Zerodha Pulse_
+- [GCC’s annual export value projected to reach up to $260 bn by FY2031:BCG](https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece) — _Zerodha Pulse_
+- ['I Quit': Wave Of F&O Traders On Reddit Walk Away. Here's What They're Saying](https://www.ndtvprofit.com/markets/i-quit-wave-of-f-o-traders-on-reddit-walk-away-heres-what-theyre-saying-12441416#publisher=newsstand) — _Zerodha Pulse_
 - [Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher](https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html) — _Moneycontrol Market Reports_
 - [Sensex, Nifty gain for third day in a row; easing volatility to support bull trend](https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html) — _Moneycontrol Market Reports_
 - [Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years](https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html) — _Moneycontrol Market Reports_

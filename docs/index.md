@@ -2,36 +2,36 @@
 title: Morning Market Report
 ---
 
-# Morning Market Report — Monday, 14 December 2026
+# Morning Market Report — Tuesday, 15 December 2026
 
 ## Index snapshot (NSE, at run time)
 
 | Index | Level | Chg% |
 |---|---:|---:|
-| NIFTY 50 | 25,931.5 | +0.04 |
-| NIFTY BANK | 64,391.7 | -0.25 |
-| NIFTY MIDCAP 100 | 62,346.8 | -0.02 |
-| NIFTY SMALLCAP 100 | 19,834.5 | -0.05 |
-| NIFTY AUTO | 28,675.8 | -0.09 |
-| NIFTY FMCG | 48,800.6 | -0.71 |
-| NIFTY IT | 33,937.5 | -0.74 |
-| NIFTY METAL | 11,676.6 | +0.30 |
-| NIFTY PHARMA | 30,623.2 | +1.32 |
-| NIFTY REALTY | 960.4 | +1.46 |
-| NIFTY ENERGY | 36,657.0 | -0.12 |
+| NIFTY 50 | 25,900.6 | -0.12 |
+| NIFTY BANK | 64,081.8 | -0.48 |
+| NIFTY MIDCAP 100 | 62,353.2 | +0.01 |
+| NIFTY SMALLCAP 100 | 19,825.3 | -0.05 |
+| NIFTY AUTO | 28,906.7 | +0.81 |
+| NIFTY FMCG | 48,576.3 | -0.46 |
+| NIFTY IT | 33,867.1 | -0.21 |
+| NIFTY METAL | 11,640.1 | -0.31 |
+| NIFTY PHARMA | 30,997.7 | +1.22 |
+| NIFTY REALTY | 954.3 | -0.63 |
+| NIFTY ENERGY | 36,348.4 | -0.84 |
 
 ## FII / DII flows (₹ crore)
 
 | Category | Buy | Sell | Net |
 |---|---:|---:|---:|
-| DII | 14303.37 | 13491.04 | **812.33** |
-| FII/FPI | 15806.22 | 14064.23 | **1741.99** |
+| DII | 11557.6 | 14033.55 | **-2475.95** |
+| FII/FPI | 16772.64 | 15704.44 | **1068.2** |
 
 ## Pre-open movers
 
-**Gainers:** SKCIL (+20.0%), TECILCHEM (+15.8%), ADL (+13.9%), SHETHJI (+13.3%), LANCORHOL (+10.6%), TOUCHWOOD (+10.3%), HEADSUP (+9.8%), ODYCORP (+9.2%)
+**Gainers:** ELGIRUBCO (+14.3%), MODTHREAD (+12.8%), SHRIKRISH (+11.0%), AKASH (+10.9%), TANFACIND (+10.8%), APEX (+10.5%), MADHUCON (+9.8%), ZENITHEXPO (+9.1%)
 
-**Losers:** PACIFICI (-18.7%), SRIKPRIND (-9.9%), MASKINVEST (-7.6%), TCIFINANCE (-6.0%), KEEPLEARN (-5.9%), MSL (-5.1%), TICL (-5.1%), UCL (-5.0%)
+**Losers:** RAYMOND (-5.0%), ENNATURE (-5.0%), TIERAMET (-5.0%), UCL (-5.0%), AIRPRO (-5.0%), KAPSTON (-5.0%), PASHUPATI (-5.0%), ORCHASP (-4.8%)
 
 ## Buy signals
 
@@ -45,25 +45,25 @@ _No candidates today._
 
 | Stock | Client | Side | Qty | Price |
 |---|---|---|---:|---:|
-| ADFFOODS | J4S FINANCIAL SOLUTIONS LLP | BUY | 694348 | 250.84 |
-| ADFFOODS | NK SECURITIES RESEARCH PRIVATE LIMITED | BUY | 596401 | 249.92 |
-| ADFFOODS | JUNOMONETA FINSOL PRIVATE LIMITED | BUY | 613237 | 251.6 |
-| AMBANIORGO | U.K.VORA | BUY | 49000 | 216.78 |
-| APEX | HRTI PRIVATE LIMITED | BUY | 157125 | 346.31 |
-| AVANTIFEED | NK SECURITIES RESEARCH PRIVATE LIMITED | BUY | 831058 | 805.73 |
-| AVANTIFEED | MICROCURVES TRADING PRIVATE LIMITED | BUY | 957185 | 804.55 |
-| BAGDIGITAL | ACME CORPORATE ADVISORS PRIVATE LIMITED | BUY | 129600 | 104.5 |
-| BAJAJHCARE | JUNOMONETA FINSOL PRIVATE LIMITED | BUY | 191940 | 379.55 |
-| BAJAJHCARE | MICROCURVES TRADING PRIVATE LIMITED | BUY | 370351 | 380.7 |
+| AARNAV | JASH SUMIT AGARWAL | BUY | 540000 | 36.81 |
+| AARNAV | AGARWAL AARNAV SUMIT | BUY | 508492 | 36.79 |
+| ACETEC | MERIDIAN ARK FUND | BUY | 135600 | 134 |
+| ACETEC | ARIHANT CAPITAL MARKETS LIMITED | BUY | 1200 | 140 |
+| AGIIL | ARIHANT CAPITAL MARKETS LIMITED | BUY | 898901 | 375.52 |
+| AMBANIORGO | U.K.VORA | BUY | 50000 | 221 |
+| APEX | MANAS KANTI SINHA | BUY | 156500 | 372.53 |
+| APEX | ALGOCORE TRADING LLP | BUY | 248956 | 372.34 |
+| APEX | QE SECURITIES LLP | BUY | 306196 | 373.51 |
+| APEX | HRTI PRIVATE LIMITED | BUY | 238801 | 371.18 |
 
 ## Headlines
 
-- [Your Friendly Neighborhood Spider-Man Trailer: Venom Threat Looms — Check Season 2 Release Date](https://www.ndtvprofit.com/entertainment/marvel-animation-your-friendly-neighborhood-spider-man-official-trailer-shows-venom-threat-check-season-2-release-date-12464106#publisher=newsstand) — _Zerodha Pulse_
-- [The Lord Of The Rings: The Hunt For Gollum Trailer Out; Andy Serkis Returns In Iconic Role, Jamie Dornan Is Aragorn](https://www.ndtvprofit.com/entertainment/the-lord-of-the-rings-the-hunt-for-gollum-trailer-out-andy-serkis-returns-in-iconic-role-jamie-dornan-is-aragorn-12464114#publisher=newsstand) — _Zerodha Pulse_
-- [Gold, Silver Rates Today December 14 Highlights: Check Prices In Jaipur, Raipur, Thrissur, Mumbai](https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-december-14-check-18k-24k-22k-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commodity-prices-12459701#publisher=newsstand) — _Zerodha Pulse_
-- [Modi, Trump, Xi In One Frame: PM Shares Pics From Miami G20 As Trade Deal Buzz Grows](https://www.ndtvprofit.com/world/modi-trump-xi-in-one-frame-pm-shares-pics-from-miami-g20-as-trade-deal-buzz-grows-12463994#publisher=newsstand) — _Zerodha Pulse_
-- [Rs 95 Lakh For An H-1B Visa? Why 55,000 Slots May Go Empty Every Year](https://www.ndtvprofit.com/world/rs-95-lakh-for-an-h-1b-visa-why-55-000-slots-may-go-empty-every-year-12464073#publisher=newsstand) — _Zerodha Pulse_
-- [Shah Rukh Khan's King Trailer Gets New Release Date And Time After Outage Issues: Check Details](https://www.ndtvprofit.com/entertainment/shah-rukh-khans-king-trailer-gets-new-release-date-and-time-after-outage-issues-check-details-12463999#publisher=newsstand) — _Zerodha Pulse_
+- [Nvidia shares down 50%, or almost $2.9 tn, from peak](https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece) — _Zerodha Pulse_
+- [Rabi crops face bigger El Niño threat as farm stress deepens](https://www.thehindu.com/business/Economy//article71818525.ece) — _Zerodha Pulse_
+- ['Typing error' stalls production, sales at India's biggest power bank maker](https://www.business-standard.com/companies/news/typing-error-stalls-production-sales-at-india-s-biggest-power-bank-maker-126121501455_1.html) — _Zerodha Pulse_
+- [Stocks To Watch Today: Zee Entertainment, PNB Housing Finance, Grasim Industries, Tata Elxsi And Maruti Suzuki](https://www.ndtvprofit.com/markets/stocks-to-watch-today-zee-entertainment-pnb-housing-finance-grasim-industries-tata-elxsi-and-maruti-suzuki-12469450#publisher=newsstand) — _Zerodha Pulse_
+- [What Are 'Perps’? Coinbase Brings Crypto’s Favourite Trading Tool To US Stocks](https://www.ndtvprofit.com/markets/what-are-perps-coinbase-brings-crypto-s-favourite-trading-tool-to-us-stocks-12469485#publisher=newsstand) — _Zerodha Pulse_
+- [A New Tech Trio? India, Australia, Canada Push Into AI And Semiconductors Together](https://www.ndtvprofit.com/technology/a-new-tech-trio-india-australia-canada-push-into-ai-and-semiconductors-together-12469313#publisher=newsstand) — _Zerodha Pulse_
 - [Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher](https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html) — _Moneycontrol Market Reports_
 - [Sensex, Nifty gain for third day in a row; easing volatility to support bull trend](https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html) — _Moneycontrol Market Reports_
 - [Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years](https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html) — _Moneycontrol Market Reports_

@@ -4,6 +4,7 @@ title: Archive
 
 # Report archive
 
+- [2026-12-15](archive/2026-12-15.html)
 - [2026-12-14](archive/2026-12-14.html)
 - [2026-12-11](archive/2026-12-11.html)
 - [2026-12-10](archive/2026-12-10.html)

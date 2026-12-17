@@ -2,23 +2,23 @@
 title: Morning Market Report
 ---
 
-# Morning Market Report — Wednesday, 16 December 2026
+# Morning Market Report — Thursday, 17 December 2026
 
 ## Index snapshot (NSE, at run time)
 
 | Index | Level | Chg% |
 |---|---:|---:|
-| NIFTY 50 | 25,666.7 | -0.90 |
-| NIFTY BANK | 63,250.9 | -1.30 |
-| NIFTY MIDCAP 100 | 61,866.2 | -0.78 |
-| NIFTY SMALLCAP 100 | 19,659.2 | -0.84 |
-| NIFTY AUTO | 28,539.8 | -1.27 |
-| NIFTY FMCG | 48,712.3 | +0.28 |
-| NIFTY IT | 32,949.8 | -2.71 |
-| NIFTY METAL | 11,647.0 | +0.06 |
-| NIFTY PHARMA | 30,808.0 | -0.61 |
-| NIFTY REALTY | 949.7 | -0.48 |
-| NIFTY ENERGY | 36,170.2 | -0.49 |
+| NIFTY 50 | 25,660.2 | -0.03 |
+| NIFTY BANK | 63,579.8 | +0.52 |
+| NIFTY MIDCAP 100 | 62,106.8 | +0.39 |
+| NIFTY SMALLCAP 100 | 19,839.2 | +0.92 |
+| NIFTY AUTO | 28,436.2 | -0.36 |
+| NIFTY FMCG | 48,883.1 | +0.35 |
+| NIFTY IT | 32,258.3 | -2.10 |
+| NIFTY METAL | 11,590.9 | -0.48 |
+| NIFTY PHARMA | 31,231.5 | +1.37 |
+| NIFTY REALTY | 947.0 | -0.28 |
+| NIFTY ENERGY | 36,451.7 | +0.78 |
 
 ## FII / DII flows (₹ crore)
 
@@ -29,39 +29,33 @@ title: Morning Market Report
 
 ## Pre-open movers
 
-**Gainers:** S&SPOWER (+14.7%), TECILCHEM (+9.8%), ADDIND (+9.8%), SUPTANERY (+8.5%), AARNAV (+8.3%), SICALLOG (+6.8%), CYBERMEDIA (+6.3%), FILATFASH (+5.9%)
+**Gainers:** DHARAN (+16.7%), MADHUCON (+12.8%), PIONRINV (+10.1%), NIRAJISPAT (+10.0%), MINALIND (+9.9%), SUPTANERY (+9.7%), AKI (+7.8%), PARNAXLAB (+7.5%)
 
-**Losers:** DHARAN (-16.7%), SHYAMTEL (-6.7%), KANANIIND (-6.3%), PARAMATRIX (-5.1%), RAYMOND (-5.0%), UCL (-5.0%), KAPSTON (-5.0%), MATANGI (-5.0%)
+**Losers:** ISHAN (-10.0%), MADHAVIPL (-5.9%), QUINT (-5.0%), KALYANIFRG (-5.0%), MATANGI (-5.0%), TIERAMET (-5.0%), ONWARDTEC (-5.0%), TAC (-5.0%)
 
 ## Buy signals
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **LT** | 4261.0 | +2.0 | 66 | 4 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Golden cross (50/200 SMA); Volume spike on up day (+2.0%) | clean |
-| **JSWSTEEL** | 1302.5 | -0.5 | 46 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Pullback in uptrend (RSI 46) | clean |
-| **LTM** | 4477.4 | +0.9 | 58 | 3 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA); Bullish candle: hammer | clean |
-| **TVSMOTOR** | 4475.2 | +1.9 | 54 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Closed back above 20 SMA | D/E high (3.2x) |
-| **TRENT** | 3204.2 | +1.3 | 49 | 3 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49); Bullish candle: hammer | PE high (89) |
-| **BANKBARODA** | 296.5 | +0.7 | 68 | 2 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA) | clean |
-| **BHARTIARTL** | 2021.2 | +0.2 | 46 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 46) | clean |
-| **CHOLAFIN** | 1757.0 | -1.2 | 48 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 48) | D/E high (6.7x) |
-| **GRASIM** | 3144.7 | +0.7 | 54 | 2 | Uptrend (above rising 50/200 SMA); MACD bullish crossover | ROE low (6%) |
-| **SBIN** | 1119.4 | -0.7 | 55 | 2 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA) | clean |
+| **HDFCBANK** | 879.0 | +0.5 | 68 | 3 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA); Bullish candle: bullish-engulfing | clean |
+| **INFY** | 1127.8 | -3.1 | 44 | 3 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 44); Golden cross (50/200 SMA) | clean |
+| **JSWSTEEL** | 1312.5 | +0.8 | 49 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Pullback in uptrend (RSI 49) | clean |
+| **SBIN** | 1074.0 | -4.1 | 43 | 3 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 43); Golden cross (50/200 SMA) | clean |
+| **TORNTPHARM** | 5184.5 | +1.5 | 67 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Bullish candle: bullish-engulfing | PE high (87) |
+| **DMART** | 3538.0 | +1.7 | 53 | 2 | Closed back above 20 SMA; Bullish candle: bullish-engulfing | PE high (74) |
+| **BAJAJ-AUTO** | 10480.0 | -2.6 | 50 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 50) | clean |
+| **BHARTIARTL** | 2020.8 | -0.0 | 46 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 46) | clean |
+| **CHOLAFIN** | 1745.7 | -0.6 | 46 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 46) | D/E high (6.7x) |
+| **DRREDDY** | 1371.0 | -0.9 | 49 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49) | ROE low (7%) |
 
 ## Sell / caution signals
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **GAIL** | 186.6 | -7.1 | 46 | 3 | Closed below 20 SMA; MACD bearish crossover; Volume spike on down day (-7.1%) | clean |
-| **TATAPOWER** | 324.8 | -1.1 | 40 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: bearish-engulfing | D/E high (1.7x) |
-| **ADANIENT** | 2444.7 | -0.9 | 27 | 2 | Downtrend (below falling 50/200 SMA); Death cross (50/200 SMA) | ROE low (6%) |
-| **COALINDIA** | 385.0 | -0.7 | 42 | 2 | Downtrend (below falling 50/200 SMA); MACD bearish crossover | clean |
-| **DIVISLAB** | 12920.0 | +0.2 | 77 | 2 | RSI overbought (77); Bearish candle: hanging-man | PE high (99) |
-| **INFY** | 1164.1 | -2.1 | 50 | 2 | Closed below 20 SMA; MACD bearish crossover | clean |
-| **MAZDOCK** | 1902.8 | +0.0 | 49 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: hanging-man | clean |
-| **POWERGRID** | 263.5 | -1.8 | 50 | 2 | Closed below 20 SMA; Bearish candle: bearish-engulfing | clean |
-| **VBL** | 413.7 | -1.9 | 43 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: bearish-engulfing | PE high (144) |
-| **IDEA** | 11.5 | +1.4 | 39 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
+| **MAZDOCK** | 1873.8 | -1.5 | 44 | 3 | Downtrend (below falling 50/200 SMA); Closed below 20 SMA; Bearish candle: shooting-star | clean |
+| **TMPV** | 257.5 | -1.6 | 42 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Closed below 20 SMA | ROE low (-2%) |
+| **CGPOWER** | 792.0 | +0.3 | 44 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | PE high (93) |
+| **POLYCAB** | 7408.0 | -0.7 | 43 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
 
 ## Bulk deals (latest)
 
@@ -80,18 +74,18 @@ title: Morning Market Report
 
 ## Headlines
 
-- [European luxury stocks hit four-year lows as 2027 recovery hopes fade](https://economictimes.indiatimes.com/markets/us-stocks/news/european-luxury-stocks-hit-four-year-lows-as-2027-recovery-hopes-fade/articleshow/136793862.cms) — _Zerodha Pulse_
-- [AI agents account for 83% of OpenAI’s India business output](https://www.thehindu.com/business/Industry/ai-agents-account-for-83-of-openais-india-business-output/article71823134.ece) — _Zerodha Pulse_
-- [Ray Dalio's Big Warning: Your Savings, Not The Govt, May Pay For Mounting National Debt](https://www.ndtvprofit.com/economy/ray-dalios-big-warning-your-savings-not-the-govt-may-pay-for-mounting-national-debt-12473433#publisher=newsstand) — _Zerodha Pulse_
-- [RR Squad For IPL 2027: Complete List Of Rajasthan Royals Players After Auction](https://www.ndtvprofit.com/sports/rr-squad-for-ipl-2027-complete-list-of-rajasthan-royals-players-after-auction-12473510#publisher=newsstand) — _Zerodha Pulse_
-- [F&O Traders, Take Note: India's Futures Trading Cost Is 270 Times The US, Highest In World](https://www.ndtvprofit.com/markets/f-o-traders-take-note-indias-futures-trading-cost-is-270-times-the-us-highest-in-world-12473542#publisher=newsstand) — _Zerodha Pulse_
-- [AI-Readiness Crucial To Catch Book Manipulation Early: FM Sitharaman Pitches Global Scale For India's Auditors](https://www.ndtvprofit.com/business/ai-readiness-crucial-for-auditors-to-catch-book-manipulation-early-fm-sitharaman-pitches-global-scale-for-indias-audit-firms-12473493#publisher=newsstand) — _Zerodha Pulse_
-- [European luxury stocks hit four-year lows as 2027 recovery hopes fade](https://economictimes.indiatimes.com/markets/us-stocks/news/european-luxury-stocks-hit-four-year-lows-as-2027-recovery-hopes-fade/articleshow/136793862.cms) — _ET Markets_
-- [India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities](https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms) — _ET Markets_
-- [HSBC takes $8.5 billion equity hit in change to how it values BoCom stake](https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms) — _ET Markets_
-- [Veritas Finance shares drop nearly 11 pc in market debut trade](https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms) — _ET Markets_
-- [InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher](https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms) — _ET Markets_
-- [Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group](https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms) — _ET Markets_
+- [Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%](https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html) — _Zerodha Pulse_
+- [Arkade makes commercial real estate debut with ₹1,000 crore office project](https://www.business-standard.com/companies/news/arkade-makes-commercial-real-estate-debut-with-1-000-crore-office-project-126121700593_1.html) — _Zerodha Pulse_
+- [Study abroad in 2027: Visa curbs, job worry test ROI for Indian students](https://www.business-standard.com/immigration/study-abroad-in-2027-visa-curbs-job-worry-test-roi-for-indian-students-126121700557_1.html) — _Zerodha Pulse_
+- [Sebi issues warning to PNB's former CFO over trading norms violations](https://www.business-standard.com/markets/news/sebi-issues-warning-to-pnb-s-former-cfo-over-trading-norms-violations-126121700579_1.html) — _Zerodha Pulse_
+- [Sebi targets dubious listed firms with trading ban, promoter asset freeze](https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html) — _Zerodha Pulse_
+- [Delhivery opens 4,580 centres across India to offer walk-in bookings](https://www.business-standard.com/companies/news/delhivery-opens-4-580-centres-across-india-to-offer-walk-in-bookings-126121700509_1.html) — _Zerodha Pulse_
+- [Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher](https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html) — _Moneycontrol Market Reports_
+- [Sensex, Nifty gain for third day in a row; easing volatility to support bull trend](https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html) — _Moneycontrol Market Reports_
+- [Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years](https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html) — _Moneycontrol Market Reports_
+- [Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action](https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html) — _Moneycontrol Market Reports_
+- [Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Finance](https://www.moneycontrol.com/news/buzzing-stocks/bulk-deals-societe-generale-marshall-wace-activebandhan-bank-bobmanappuram-finance_17532011.html) — _Moneycontrol Buzzing Stocks_
+- [Gainers and Losers: 10 stocks that moved the most on April 23](https://www.moneycontrol.com/news/buzzing-stocks/gainerslosers-10-stocks-that-movedmostapril-23_17531921.html) — _Moneycontrol Buzzing Stocks_
 
 ---
 _Signals are rule-based screens on EOD data, not investment advice. Verify fundamentals (Screener.in) and news before acting._

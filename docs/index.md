@@ -2,84 +2,90 @@
 title: Morning Market Report
 ---
 
-# Morning Market Report — Thursday, 17 December 2026
+# Morning Market Report — Friday, 18 December 2026
 
 ## Index snapshot (NSE, at run time)
 
 | Index | Level | Chg% |
 |---|---:|---:|
-| NIFTY 50 | 25,660.2 | -0.03 |
-| NIFTY BANK | 63,579.8 | +0.52 |
-| NIFTY MIDCAP 100 | 62,106.8 | +0.39 |
-| NIFTY SMALLCAP 100 | 19,839.2 | +0.92 |
-| NIFTY AUTO | 28,436.2 | -0.36 |
-| NIFTY FMCG | 48,883.1 | +0.35 |
-| NIFTY IT | 32,258.3 | -2.10 |
-| NIFTY METAL | 11,590.9 | -0.48 |
-| NIFTY PHARMA | 31,231.5 | +1.37 |
-| NIFTY REALTY | 947.0 | -0.28 |
-| NIFTY ENERGY | 36,451.7 | +0.78 |
+| NIFTY 50 | 25,810.3 | +0.58 |
+| NIFTY BANK | 64,002.5 | +0.66 |
+| NIFTY MIDCAP 100 | 62,396.3 | +0.47 |
+| NIFTY SMALLCAP 100 | 19,992.9 | +0.77 |
+| NIFTY AUTO | 28,460.2 | +0.08 |
+| NIFTY FMCG | 49,097.9 | +0.44 |
+| NIFTY IT | 32,617.0 | +1.11 |
+| NIFTY METAL | 11,656.6 | +0.57 |
+| NIFTY PHARMA | 31,755.0 | +1.68 |
+| NIFTY REALTY | 933.4 | -1.45 |
+| NIFTY ENERGY | 36,688.9 | +0.65 |
 
 ## FII / DII flows (₹ crore)
 
 | Category | Buy | Sell | Net |
 |---|---:|---:|---:|
-| DII | 16890.94 | 17317.3 | **-426.36** |
-| FII/FPI | 15165.96 | 13181.55 | **1984.41** |
+| DII | 15790.01 | 14439.52 | **1350.49** |
+| FII/FPI | 14220.8 | 12748.14 | **1472.66** |
 
 ## Pre-open movers
 
-**Gainers:** DHARAN (+16.7%), MADHUCON (+12.8%), PIONRINV (+10.1%), NIRAJISPAT (+10.0%), MINALIND (+9.9%), SUPTANERY (+9.7%), AKI (+7.8%), PARNAXLAB (+7.5%)
+**Gainers:** WCART-RE (+50.0%), GLFL (+20.0%), CCCL (+19.0%), DHARAN (+14.3%), MANAKSIA (+10.0%), TECILCHEM (+9.9%), AKI (+9.9%), URAVIDEF (+8.8%)
 
-**Losers:** ISHAN (-10.0%), MADHAVIPL (-5.9%), QUINT (-5.0%), KALYANIFRG (-5.0%), MATANGI (-5.0%), TIERAMET (-5.0%), ONWARDTEC (-5.0%), TAC (-5.0%)
+**Losers:** SHREESIDHI (-10.0%), SHANTI (-6.8%), MFML (-6.2%), SARVESHWAR (-5.5%), ZENITHEXPO (-5.1%), OWAIS (-5.0%), KALYANIFRG (-5.0%), SGLRES (-5.0%)
 
 ## Buy signals
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **HDFCBANK** | 879.0 | +0.5 | 68 | 3 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA); Bullish candle: bullish-engulfing | clean |
-| **INFY** | 1127.8 | -3.1 | 44 | 3 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 44); Golden cross (50/200 SMA) | clean |
-| **JSWSTEEL** | 1312.5 | +0.8 | 49 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Pullback in uptrend (RSI 49) | clean |
-| **SBIN** | 1074.0 | -4.1 | 43 | 3 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 43); Golden cross (50/200 SMA) | clean |
-| **TORNTPHARM** | 5184.5 | +1.5 | 67 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Bullish candle: bullish-engulfing | PE high (87) |
-| **DMART** | 3538.0 | +1.7 | 53 | 2 | Closed back above 20 SMA; Bullish candle: bullish-engulfing | PE high (74) |
-| **BAJAJ-AUTO** | 10480.0 | -2.6 | 50 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 50) | clean |
-| **BHARTIARTL** | 2020.8 | -0.0 | 46 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 46) | clean |
-| **CHOLAFIN** | 1745.7 | -0.6 | 46 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 46) | D/E high (6.7x) |
-| **DRREDDY** | 1371.0 | -0.9 | 49 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49) | ROE low (7%) |
+| **DRREDDY** | 1395.1 | +1.8 | 54 | 4 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Closed back above 20 SMA; Bullish candle: bullish-engulfing | ROE low (7%) |
+| **DLF** | 807.0 | +1.3 | 62 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Bullish candle: bullish-engulfing | clean |
+| **HDFCBANK** | 877.5 | -0.2 | 67 | 3 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA); Bullish candle: hammer | clean |
+| **ICICIBANK** | 1659.5 | +1.6 | 59 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Closed back above 20 SMA | clean |
+| **JSWSTEEL** | 1312.4 | -0.0 | 49 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Pullback in uptrend (RSI 49) | clean |
+| **LT** | 4290.0 | +0.0 | 67 | 3 | Uptrend (above rising 50/200 SMA); Within 5% of 52w high; Golden cross (50/200 SMA) | clean |
+| **M&M** | 3492.4 | +0.1 | 61 | 3 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA); Bullish candle: hammer | clean |
+| **SBIN** | 1082.8 | +0.8 | 45 | 3 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 45); Golden cross (50/200 SMA) | clean |
+| **BAJFINANCE** | 1072.6 | -0.6 | 49 | 2 | Uptrend (above rising 50/200 SMA); Pullback in uptrend (RSI 49) | D/E high (3.4x) |
+| **BANKBARODA** | 291.1 | +1.4 | 60 | 2 | Uptrend (above rising 50/200 SMA); Golden cross (50/200 SMA) | clean |
 
 ## Sell / caution signals
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **MAZDOCK** | 1873.8 | -1.5 | 44 | 3 | Downtrend (below falling 50/200 SMA); Closed below 20 SMA; Bearish candle: shooting-star | clean |
-| **TMPV** | 257.5 | -1.6 | 42 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Closed below 20 SMA | ROE low (-2%) |
-| **CGPOWER** | 792.0 | +0.3 | 44 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | PE high (93) |
-| **POLYCAB** | 7408.0 | -0.7 | 43 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
+| **JIOFIN** | 211.2 | +0.3 | 38 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: hanging-man | PE high (80), ROE low (1%) |
+| **MUTHOOTFIN** | 2464.4 | -1.4 | 40 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: bearish-engulfing | D/E high (4.0x) |
+| **EICHERMOT** | 8356.0 | -0.9 | 64 | 2 | MACD bearish crossover; Bearish candle: hanging-man | clean |
+| **HCLTECH** | 1433.5 | -1.9 | 48 | 2 | Closed below 20 SMA; MACD bearish crossover | clean |
+| **HINDALCO** | 914.2 | -1.2 | 48 | 2 | Closed below 20 SMA; Bearish candle: bearish-engulfing | clean |
+| **MAZDOCK** | 1865.0 | -0.5 | 43 | 2 | Downtrend (below falling 50/200 SMA); MACD bearish crossover | clean |
+| **POLYCAB** | 7431.5 | +0.3 | 44 | 2 | Downtrend (below falling 50/200 SMA); Bearish candle: shooting-star | clean |
+| **SUNPHARMA** | 2075.0 | -0.4 | 72 | 2 | RSI overbought (72); Bearish candle: shooting-star | clean |
+| **TECHM** | 931.5 | -1.4 | 53 | 2 | MACD bearish crossover; Bearish candle: shooting-star | clean |
+| **TITAN** | 4694.6 | -0.8 | 48 | 2 | Closed below 20 SMA; MACD bearish crossover | D/E high (2.2x) |
 
 ## Bulk deals (latest)
 
 | Stock | Client | Side | Qty | Price |
 |---|---|---|---:|---:|
-| ACOL | KISHOREKUMAR SUKHLAL JAIN | BUY | 93600 | 105.9 |
-| ACOL | ASTROID FINSOL LLP | BUY | 301200 | 105.9 |
-| ACOL | NIRAJ RAJNIKANT SHAH | BUY | 100800 | 106 |
-| AEROPLANE | MANSUKH SECURITIES & FINANCE LIMITED | BUY | 584013 | 275.08 |
-| AEROPLANE | RUDR AMIT JALAN | BUY | 637937 | 275.53 |
-| AGIIL | ARIHANT CAPITAL MARKETS LIMITED | BUY | 874499 | 396.95 |
-| APLAPOLLO | BOFA SECURITIES EUROPE SA | BUY | 1492453 | 1581.66 |
-| ARMEE | PAWAN KUMAR MITTAL | BUY | 169897 | 312.58 |
-| ARROWGREEN | MARWADI SHARES AND FINANCE LTD. | BUY | 88638 | 752.85 |
-| ARROWGREEN | ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED | BUY | 85048 | 770.99 |
+| ACSTECH | ANKITA VISHAL SHAH | BUY | 35461 | 77.96 |
+| AGIIL | ARIHANT CAPITAL MARKETS LIMITED | BUY | 878398 | 393.87 |
+| APLAPOLLO | GRAVITON RESEARCH CAPITAL LLP | BUY | 1837567 | 1644.07 |
+| ARMEE | ACME CAPITAL MARKET LIMITED | BUY | 190773 | 326.09 |
+| ARMEE | PAWAN KUMAR MITTAL | BUY | 162963 | 331.44 |
+| AWHCL | ALGOCORE TRADING LLP | BUY | 389700 | 343.82 |
+| AWHCL | IRAGE BROKING SERVICES LLP | BUY | 197769 | 344.7 |
+| AWHCL | QE SECURITIES LLP | BUY | 137309 | 342.4 |
+| AWHCL | JUNOMONETA FINSOL PRIVATE LIMITED | BUY | 234738 | 343.88 |
+| AWHCL | MICROCURVES TRADING PRIVATE LIMITED | BUY | 568171 | 343.78 |
 
 ## Headlines
 
-- [Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%](https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html) — _Zerodha Pulse_
-- [Arkade makes commercial real estate debut with ₹1,000 crore office project](https://www.business-standard.com/companies/news/arkade-makes-commercial-real-estate-debut-with-1-000-crore-office-project-126121700593_1.html) — _Zerodha Pulse_
-- [Study abroad in 2027: Visa curbs, job worry test ROI for Indian students](https://www.business-standard.com/immigration/study-abroad-in-2027-visa-curbs-job-worry-test-roi-for-indian-students-126121700557_1.html) — _Zerodha Pulse_
-- [Sebi issues warning to PNB's former CFO over trading norms violations](https://www.business-standard.com/markets/news/sebi-issues-warning-to-pnb-s-former-cfo-over-trading-norms-violations-126121700579_1.html) — _Zerodha Pulse_
-- [Sebi targets dubious listed firms with trading ban, promoter asset freeze](https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html) — _Zerodha Pulse_
-- [Delhivery opens 4,580 centres across India to offer walk-in bookings](https://www.business-standard.com/companies/news/delhivery-opens-4-580-centres-across-india-to-offer-walk-in-bookings-126121700509_1.html) — _Zerodha Pulse_
+- [PSU bank stocks rally up to 3.5% on reports of proposed FDI limit hike to 49%](https://www.thehindu.com/business/psu-bank-stocks-rally-up-to-35-on-reports-of-proposed-fdi-limit-hike-to-49/article71830486.ece) — _Zerodha Pulse_
+- [India's interests fully protected in trade deal with US: Piyush Goyal](https://www.business-standard.com/economy/news/india-s-interests-fully-protected-in-trade-deal-with-us-piyush-goyal-126121800564_1.html) — _Zerodha Pulse_
+- [Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma](https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html) — _Zerodha Pulse_
+- [Foreign Investors Are Not India's Economic Report Card](https://www.ndtvprofit.com/economy/foreign-investors-are-not-indias-economic-report-card-12482306#publisher=newsstand) — _Zerodha Pulse_
+- [After Siraj's 3- Wicket Haul, Gavaskar Delivers SHOCK Warning To Team India](https://www.ndtvprofit.com/sports/after-sirajs-3-wicket-haul-gavaskar-delivers-shock-warning-to-team-india-12482327#publisher=newsstand) — _Zerodha Pulse_
+- [Stock Market Today: Sensex Gains 300 Points, Nifty 50 Near 25,750; Sun Pharma Hits All-time High](https://www.ndtvprofit.com/markets/stock-market-today-live-updates-december-18-sensex-today-nifty-50-boj-rate-hike-global-cues-asian-markets-nse-bse-it-stocks-fii-oil-prices-today-brent-12480974#publisher=newsstand) — _Zerodha Pulse_
 - [Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher](https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html) — _Moneycontrol Market Reports_
 - [Sensex, Nifty gain for third day in a row; easing volatility to support bull trend](https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html) — _Moneycontrol Market Reports_
 - [Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years](https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html) — _Moneycontrol Market Reports_

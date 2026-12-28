@@ -2,23 +2,23 @@
 title: Morning Market Report
 ---
 
-# Morning Market Report — Friday, 25 December 2026
+# Morning Market Report — Monday, 28 December 2026
 
 ## Index snapshot (NSE, at run time)
 
 | Index | Level | Chg% |
 |---|---:|---:|
-| NIFTY 50 | 25,280.4 | -0.96 |
-| NIFTY BANK | 62,977.1 | -0.02 |
-| NIFTY MIDCAP 100 | 60,868.7 | -0.94 |
-| NIFTY SMALLCAP 100 | 19,742.8 | -0.45 |
-| NIFTY AUTO | 27,921.2 | -1.63 |
-| NIFTY FMCG | 47,574.7 | -2.09 |
-| NIFTY IT | 31,582.5 | -2.38 |
-| NIFTY METAL | 11,411.0 | -0.20 |
-| NIFTY PHARMA | 31,476.7 | -0.55 |
-| NIFTY REALTY | 915.8 | -1.94 |
-| NIFTY ENERGY | 36,057.3 | -0.42 |
+| NIFTY 50 | 25,390.7 | +0.44 |
+| NIFTY BANK | 63,391.8 | +0.66 |
+| NIFTY MIDCAP 100 | 61,081.3 | +0.35 |
+| NIFTY SMALLCAP 100 | 19,667.7 | -0.38 |
+| NIFTY AUTO | 27,983.0 | +0.22 |
+| NIFTY FMCG | 47,714.0 | +0.29 |
+| NIFTY IT | 31,871.5 | +0.92 |
+| NIFTY METAL | 11,385.4 | -0.22 |
+| NIFTY PHARMA | 31,530.6 | +0.17 |
+| NIFTY REALTY | 924.0 | +0.91 |
+| NIFTY ENERGY | 36,210.4 | +0.42 |
 
 ## FII / DII flows (₹ crore)
 
@@ -29,9 +29,9 @@ title: Morning Market Report
 
 ## Pre-open movers
 
-**Gainers:** ARCIIL (+19.9%), DHARAN (+16.7%), AARON (+14.8%), CLEDUCATE (+12.3%), SAMPANN (+11.7%), EXXARO (+11.4%), SAICAPI (+10.0%), TFL (+9.6%)
+**Gainers:** CAMLIN-RE1 (+100.0%), SUPREME (+17.9%), WCART-RE (+14.3%), PBMPOLY (+11.6%), SHIVAUM (+11.0%), VISACHROME (+9.6%), RAMKY (+8.4%), IPRINGLTD (+8.3%)
 
-**Losers:** HUBTOWN (-10.0%), SUNSHINE (-10.0%), AGIIL (-10.0%), RATNAVEER (-10.0%), COMSYN (-10.0%), MOTISONS (-9.9%), BOHRAIND (-9.7%), STUDIOLSD (-8.1%)
+**Losers:** ARTNIRMAN (-18.8%), CYIENTDLM (-18.4%), MARSONS (-10.0%), HUBTOWN (-10.0%), SUNSHINE (-10.0%), AGIIL (-10.0%), COMSYN (-10.0%), RATNAVEER (-10.0%)
 
 ## Buy signals
 
@@ -52,7 +52,7 @@ title: Morning Market Report
 
 | Stock | Close | Chg% | RSI | Score | Reasons | Fundamental flags |
 |---|---:|---:|---:|---:|---|---|
-| **CGPOWER** | 777.9 | -1.5 | 40 | 3 | Downtrend (below falling 50/200 SMA); MACD bearish crossover; Bearish candle: bearish-engulfing | PE high (89) |
+| **CGPOWER** | 777.9 | -1.5 | 40 | 3 | Downtrend (below falling 50/200 SMA); MACD bearish crossover; Bearish candle: bearish-engulfing | PE high (90) |
 | **CUMMINSIND** | 4219.7 | -1.8 | 45 | 3 | Downtrend (below falling 50/200 SMA); Closed below 20 SMA; Bearish candle: bearish-engulfing | clean |
 | **MUTHOOTFIN** | 2472.0 | +0.9 | 43 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: shooting-star | D/E high (4.0x) |
 | **ONGC** | 216.5 | -0.6 | 41 | 3 | Downtrend (below falling 50/200 SMA); Within 5% of 52w low; Bearish candle: hanging-man | clean |
@@ -80,12 +80,12 @@ title: Morning Market Report
 
 ## Headlines
 
-- [Bharat Forge-Led Consortium Wins L1 Bid For India's Indigenous Fifth-Generation Fighter Jet AMCA](https://www.ndtvprofit.com/business/bharat-forge-led-consortium-wins-l1-bid-for-indias-indigenous-fifth-generation-fighter-jet-amca-12511877#publisher=newsstand) — _Zerodha Pulse_
-- [Prince Harry's $60 Million Fortune Could Face UK Tax Scrutiny After Return: Report](https://www.ndtvprofit.com/world/prince-harrys-60-million-fortune-could-face-uk-tax-scrutiny-after-return-report-12511885#publisher=newsstand) — _Zerodha Pulse_
-- [FY27 fiscal deficit target of 4.3% achievable; may fall to 4% in FY28: EY](https://www.business-standard.com/economy/news/fy27-fiscal-deficit-target-of-4-3-achievable-may-fall-to-4-in-fy28-ey-126122500385_1.html) — _Zerodha Pulse_
-- [Want Better AI Results? Google Shares 70 Prompts Worth Trying](https://www.ndtvprofit.com/technology/want-better-ai-results-google-shares-70-prompts-worth-trying-12511823#publisher=newsstand) — _Zerodha Pulse_
-- [Godfrey Phillips Faces Delhi High Court Setback In Funda Lemon Chaskaa Trademark Case](https://www.ndtvprofit.com/business/godfrey-phillips-faces-delhi-high-court-setback-in-funda-lemon-chaskaa-trademark-case-12511689#publisher=newsstand) — _Zerodha Pulse_
-- [Kotak Customers Alert: Some E-Banking Facilities To Be Unavailable For Five Hours On Dec 26; Check Affected Services](https://www.ndtvprofit.com/business/kotak-customers-alert-some-e-banking-facilities-to-be-unavailable-for-five-hours-on-dec-26-check-affected-services-12511676#publisher=newsstand) — _Zerodha Pulse_
+- [Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month](https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms) — _Zerodha Pulse_
+- [Stock markets rebound on value buying; Sensex climbs 340 points, Nifty ends near 25,400](https://www.thehindu.com/business/markets/stock-markets-rebound-on-value-buying-sensex-climbs-340-points-nifty-ends-near-25400/article71864812.ece) — _Zerodha Pulse_
+- [India's industrial output grows 2.8% in November, shows govt data](https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html) — _Zerodha Pulse_
+- [Lam Research Gets SEZ Nod For Rs 5,848-Crore Bengaluru Chip Unit Amid Embassy Land Fight](https://www.ndtvprofit.com/business/lam-research-gets-sez-nod-for-rs-5-848-crore-bengaluru-chip-unit-amid-embassy-land-fight-12521558#publisher=newsstand) — _Zerodha Pulse_
+- [Rupee slumps 50 paise to close at 93.51 against U.S. dollar](https://www.thehindu.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar/article71864810.ece) — _Zerodha Pulse_
+- [Budget 2027: Use Your Rs 1.25 Lakh Tax-Free Gains Before March. The Harvesting Trick Most Investors Skip](https://www.ndtvprofit.com/business/budget-2027-use-your-rs-1-25-lakh-tax-free-gains-before-march-the-harvesting-trick-most-investors-skip-12521224#publisher=newsstand) — _Zerodha Pulse_
 - [Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher](https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html) — _Moneycontrol Market Reports_
 - [Sensex, Nifty gain for third day in a row; easing volatility to support bull trend](https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html) — _Moneycontrol Market Reports_
 - [Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years](https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html) — _Moneycontrol Market Reports_
